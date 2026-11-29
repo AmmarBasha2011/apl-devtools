@@ -710,7 +710,6 @@ DEVTOOLS_PROPS = {
     'التعليق': 'annotation',
     'الكلمات_المفتاحية': 'kwarg',
     'المتغير': 'vararg',
-    'الحجة': 'arg',
     'الحارس': 'guard',
     'المتغيرات_الاختيارية': 'optional_vars',
     'الأبعاد': 'dims',
