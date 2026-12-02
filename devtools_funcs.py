@@ -365,6 +365,7 @@ DEVTOOLS_FUNCS = {
     "اقرأ_نص_يونيكود_سطر": "pickletools.read_unicodestringnl",
     "واصفة_حجة": "pickletools.ArgumentDescriptor",
     "معلومات_رمز_الباييكن": "pickletools.OpcodeInfo",
+    "إحصاءات_الأداء": "pstats.Stats",
 }
 
 

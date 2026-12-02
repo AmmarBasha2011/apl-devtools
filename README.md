@@ -767,6 +767,7 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `رقم_بدء` | `start` | ثابت |
 | `العدد` | `count` | ثابت |
 | `أعلام_خيارات` | `optionflags` | ثابت |
+| `إحصاءات_الأداء` | `pstats.Stats` | دالة |
 
 ## الملفات
 
