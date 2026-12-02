@@ -34,8 +34,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `مسار_المصدر_المطلق` | `inspect.getabsfile` | دالة |
 | `حجج_الشيفرة` | `inspect.getargs` | دالة |
 | `قيم_الحجج` | `inspect.getargvalues` | دالة |
-| `محلي_المولد_غير_المتزامن` | `inspect.getasyncgenlocals` | دالة |
-| `حالة_المولد_غير_المتزامن` | `inspect.getasyncgenstate` | دالة |
 | `خاصية_ساكنة` | `inspect.getattr_static` | دالة |
 | `كتلة_الشيفرة` | `inspect.getblock` | دالة |
 | `حجج_الاستدعاء` | `inspect.getcallargs` | دالة |
@@ -80,10 +78,8 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `هو_دالة_كائن` | `inspect.ismethod` | دالة |
 | `هو_غلاف_دالة_كائن` | `inspect.ismethodwrapper` | دالة |
 | `هو_وحدة` | `inspect.ismodule` | دالة |
-| `هو_حزمة` | `inspect.ispackage` | دالة |
 | `هو_إجراء` | `inspect.isroutine` | دالة |
 | `هو_تتبع_خطأ` | `inspect.istraceback` | دالة |
-| `علّم_دالة_تعاونية` | `inspect.markcoroutinefunction` | دالة |
 | `توقيع_الدالة` | `inspect.signature` | دالة |
 | `فك_التغليف` | `inspect.unwrap` | دالة |
 | `نهاية_الكتلة` | `inspect.EndOfBlock` | دالة |
@@ -91,7 +87,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `مواصفات_الحجج_الكاملة` | `inspect.FullArgSpec` | دالة |
 | `معامل` | `inspect.Parameter` | دالة |
 | `ملخص_التتبع` | `inspect.Traceback` | دالة |
-| `قارن_شجرتين` | `ast.compare` | دالة |
 | `أفرغ_الشجرة` | `ast.dump` | دالة |
 | `صحّح_المواضع_الناقصة` | `ast.fix_missing_locations` | دالة |
 | `توثيق_الشجرة` | `ast.get_docstring` | دالة |
@@ -128,7 +123,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `عقدة_تعبير_شرطي` | `ast.IfExp` | دالة |
 | `مقارنة_ضمن` | `ast.In` | دالة |
 | `نوع_تفاعلي` | `ast.Interactive` | دالة |
-| `عقدة_تضمين_نصي` | `ast.Interpolation` | دالة |
 | `مقارنة_هو` | `ast.Is` | دالة |
 | `عقدة_لامدا` | `ast.Lambda` | دالة |
 | `عقدة_فهم_قائمة` | `ast.ListComp` | دالة |
@@ -144,7 +138,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `عملية_نفي` | `ast.Not` | دالة |
 | `مقارنة_لا_يساوي` | `ast.NotEq` | دالة |
 | `عملية_منطقية_أو` | `ast.Or` | دالة |
-| `نوع_وسيط_معامل` | `ast.ParamSpec` | دالة |
 | `عقدة_تمرير` | `ast.Pass` | دالة |
 | `عملية_أس` | `ast.Pow` | دالة |
 | `عقدة_إرجاع` | `ast.Return` | دالة |
@@ -154,7 +147,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `سياق_تخزين` | `ast.Store` | دالة |
 | `عقدة_فهرسة` | `ast.Subscript` | دالة |
 | `عقدة_صف` | `ast.Tuple` | دالة |
-| `عقدة_تعريف_اسم_نوع` | `ast.TypeAlias` | دالة |
 | `عملية_جمع_أحادية` | `ast.UAdd` | دالة |
 | `عملية_طرح_أحادية` | `ast.USub` | دالة |
 | `عقدة_عملية_أحادية` | `ast.UnaryOp` | دالة |
@@ -180,7 +172,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `أهداف_القفز` | `dis.findlabels` | دالة |
 | `بدايات_الأسطر` | `dis.findlinestarts` | دالة |
 | `التعليمات` | `dis.get_instructions` | دالة |
-| `مُنسّق` | `dis.Formatter` | دالة |
 | `تعليمة` | `dis.Instruction` | دالة |
 | `مواضع` | `dis.Positions` | دالة |
 | `ولّد_الرموز` | `tokenize.generate_tokens` | دالة |
@@ -205,8 +196,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `ملخص_إطار_الاستدعاء` | `traceback.FrameSummary` | دالة |
 | `ملخص_المكدس` | `traceback.StackSummary` | دالة |
 | `استثناء_التتبع` | `traceback.TracebackException` | دالة |
-| `نص_مساعدة_إذن_الخروج` | `pdb.exit_with_permission_help_text` | دالة |
-| `أول_سطر_قابل_للتنفيذ` | `pdb.find_first_executable_line` | دالة |
 | `ابحث_عن_دالة` | `pdb.find_function` | دالة |
 | `آخر_تعليمة_إلى_سطر` | `pdb.lasti2lineno` | دالة |
 | `تشريح_بعد_الوفاة` | `pdb.post_mortem` | دالة |
@@ -303,7 +292,6 @@ pip install inspect ast dis tokenize symtable traceback pdb doctest timeit profi
 | `تفاعل_مباشر` | `code.interact` | دالة |
 | `وحدة_تحكم_تفاعلية` | `code.InteractiveConsole` | دالة |
 | `مفسّر_تفاعلي` | `code.InteractiveInterpreter` | دالة |
-| `مُنهي_الجلسة` | `code.Quitter` | دالة |
 | `ترجم_أمراً` | `codeop.compile_command` | دالة |
 | `فك_شيفرة_الباييكن` | `pickletools.dis` | دالة |
 | `ولّد_عمليات_الباييكن` | `pickletools.genops` | دالة |
