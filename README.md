@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة devtools للغة APL
 
 كلمات عربية للغة APL تلف inspect, ast, dis, tokenize, symtable, traceback, pdb, doctest, timeit, profile, cProfile, pstats, tracemalloc, gc, trace, linecache, warnings, importlib, compileall, py_compile, code, codeop, pickletools.
